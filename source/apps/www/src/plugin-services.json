@@ -1,0 +1,17 @@
+{
+  "$comment": "Plug-in services shown on the site. Single source of truth for the cards and for GET /api/plugins/status. keyName is only the NAME of an environment variable on the box; never put a real key in this file. Monetizable services sort first.",
+  "services": [
+    { "id": "stripe", "name": "Stripe", "category": "Payments", "monetizable": true, "what": "Take card payments, send invoices and payment links, and get paid out.", "connects": ["Official API", "MCP server", "Webhook"], "keyName": "STRIPE_SECRET_KEY" },
+    { "id": "square", "name": "Square", "category": "Payments", "monetizable": true, "what": "In-person and online payments, invoices and a point of sale for trades and shops.", "connects": ["Official API", "MCP server", "Webhook"], "keyName": "SQUARE_ACCESS_TOKEN" },
+    { "id": "calendly", "name": "Calendly", "category": "Booking", "monetizable": true, "what": "Let customers book paid or free appointments straight into your diary.", "connects": ["Official API", "Webhook"], "keyName": "CALENDLY_API_TOKEN" },
+    { "id": "calcom", "name": "Cal.com", "category": "Booking", "monetizable": true, "what": "Open-source booking pages with payments and team round-robin.", "connects": ["Official API", "Webhook"], "keyName": "CALCOM_API_KEY" },
+    { "id": "twilio", "name": "Twilio", "category": "Voice & phone", "monetizable": true, "what": "Phone numbers, calls and SMS for reminders, missed-call text-back and receptionists.", "connects": ["Official API", "MCP server", "Webhook"], "keyName": "TWILIO_AUTH_TOKEN" },
+    { "id": "retell", "name": "Retell AI", "category": "Voice & phone", "monetizable": true, "what": "AI voice agents that answer calls, qualify leads and book jobs.", "connects": ["Official API", "Webhook"], "keyName": "RETELL_API_KEY" },
+    { "id": "xero", "name": "Xero", "category": "Invoicing", "monetizable": true, "what": "Raise invoices, chase payments and reconcile in your accounts.", "connects": ["Official API", "MCP server", "Webhook"], "keyName": "XERO_CLIENT_SECRET" },
+    { "id": "google-calendar", "name": "Google Calendar", "category": "Calendar", "monetizable": false, "what": "Read and add events so bots know when you are free.", "connects": ["Official API", "MCP server"], "keyName": "GOOGLE_CALENDAR_CREDENTIALS" },
+    { "id": "gmail", "name": "Gmail", "category": "Email", "monetizable": false, "what": "Triage the inbox, draft replies and file receipts.", "connects": ["Official API", "MCP server"], "keyName": "GMAIL_CREDENTIALS" },
+    { "id": "slack", "name": "Slack", "category": "Messaging", "monetizable": false, "what": "Post updates and take requests from a channel.", "connects": ["Official API", "MCP server", "Webhook"], "keyName": "SLACK_BOT_TOKEN" },
+    { "id": "notion", "name": "Notion", "category": "Docs", "monetizable": false, "what": "Keep job notes, SOPs and client docs in one place.", "connects": ["Official API", "MCP server"], "keyName": "NOTION_API_KEY" },
+    { "id": "github", "name": "GitHub", "category": "Code", "monetizable": false, "what": "Let the coding bot open issues and pull requests.", "connects": ["Official API", "MCP server", "Webhook"], "keyName": "GITHUB_TOKEN" }
+  ]
+}

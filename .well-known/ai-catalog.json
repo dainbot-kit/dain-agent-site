@@ -1,0 +1,293 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Agent Desk",
+    "documentationUrl": "https://dainbot-kit.github.io/dain-agent-site//docs/"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:agent desk.com:docs:llms",
+      "displayName": "Agent Desk agent guide",
+      "type": "text/plain",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//llms.txt",
+      "description": "Product overview, agent-assisted setup guidance, and canonical resources."
+    },
+    {
+      "identifier": "urn:air:agent desk.com:docs:overview",
+      "displayName": "Agent Desk overview",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//index.md",
+      "description": "Features, model choices, self-hosting, and common questions."
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:getting-started",
+      "displayName": "Getting started",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:troubleshooting",
+      "displayName": "Troubleshooting",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/troubleshooting.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:bots-and-chats",
+      "displayName": "Bots and chats",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/bots-and-chats.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:import-an-agent",
+      "displayName": "Import an agent",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/import-an-agent.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:integrations",
+      "displayName": "Connect apps",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/integrations.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:routines",
+      "displayName": "Routines",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/routines.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:pages",
+      "displayName": "Pages",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/pages.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:computer",
+      "displayName": "The bot's computer",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/computer.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:memory",
+      "displayName": "Memory",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/memory.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:skills",
+      "displayName": "Skills",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/skills.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:approvals",
+      "displayName": "Approvals",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/approvals.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:groups",
+      "displayName": "Groups and teamwork",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/groups.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:voice-and-calls",
+      "displayName": "Voice and calls",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/voice-and-calls.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:meetings",
+      "displayName": "Meetings",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/meetings.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:messaging-apps",
+      "displayName": "Chat apps",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/messaging-apps.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:models",
+      "displayName": "Models",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/models.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:model-subscriptions",
+      "displayName": "Model subscriptions",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/model-subscriptions.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:spaces",
+      "displayName": "Spaces",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/spaces.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:bot-secrets",
+      "displayName": "Reusable credentials",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/bot-secrets.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:account",
+      "displayName": "Account and billing",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/account.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:desktop-app",
+      "displayName": "Desktop app",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/desktop-app.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:mobile-app",
+      "displayName": "Mobile app",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/mobile-app.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:fleet-management",
+      "displayName": "Bots that manage bots",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/fleet-management.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:build-a-plugin",
+      "displayName": "Build a plugin",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/build-a-plugin.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:board",
+      "displayName": "Ticket board",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/board.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:self-host",
+      "displayName": "Overview",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/self-host.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:self-host-configuration",
+      "displayName": "Configuration",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/self-host-configuration.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:self-host-secrets",
+      "displayName": "Secrets",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/self-host-secrets.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:self-host-production",
+      "displayName": "Production deployment",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/self-host-production.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:self-host-upgrading",
+      "displayName": "Upgrading",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/self-host-upgrading.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:self-host-backups",
+      "displayName": "Backup and restore",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/self-host-backups.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:self-host-accounts",
+      "displayName": "Sign-in and accounts",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/self-host-accounts.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:self-host-models",
+      "displayName": "Models",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/self-host-models.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:self-host-integrations",
+      "displayName": "Tools and integrations",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/self-host-integrations.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:self-host-inbound-email",
+      "displayName": "Bot email addresses",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/self-host-inbound-email.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:self-host-meetings",
+      "displayName": "Meeting bots",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/self-host-meetings.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:self-host-sandbox-providers",
+      "displayName": "Computer providers",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/self-host-sandbox-providers.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:self-host-docker-computers",
+      "displayName": "Docker computers",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/self-host-docker-computers.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:computer-runtime",
+      "displayName": "Computer runtime",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/computer-runtime.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:self-host-storage",
+      "displayName": "Storage and encryption",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/self-host-storage.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:self-host-clients",
+      "displayName": "Apps and clients",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/self-host-clients.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:self-host-billing",
+      "displayName": "Billing",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/self-host-billing.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:self-host-observability",
+      "displayName": "Logs and monitoring",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/self-host-observability.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:self-host-audit-log",
+      "displayName": "Audit log",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/self-host-audit-log.md"
+    },
+    {
+      "identifier": "urn:air:agent desk.com:doc:self-host-restricted-network",
+      "displayName": "Restricted networks",
+      "type": "text/markdown",
+      "url": "https://dainbot-kit.github.io/dain-agent-site//dain-agent-site/docs/self-host-restricted-network.md"
+    }
+  ]
+}

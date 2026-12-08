@@ -1,0 +1,58 @@
+---
+import config from "../plugin-services.json";
+
+type Service = (typeof config.services)[number];
+// Money-making services (payments, booking, voice/phone, invoicing) first, then the rest.
+const services: Service[] = [...config.services].sort(
+  (a, b) => Number(b.monetizable) - Number(a.monetizable),
+);
+const isPublic = import.meta.env.PUBLIC_SITE_MODE === "public";
+---
+
+<section id="plugins" class="section plugins" data-public={isPublic ? "true" : "false"}>
+  <div class="section-intro">
+    <div class="eyebrow">Plug-in services</div>
+    <h2 class="section-heading">Connect the tools that make you money</h2>
+    <p class="section-copy">
+      Payments, bookings and phones come first. Every card is read from one config file. Connect only
+      checks whether a key is set on the server; no keys live in this page and nothing is called.
+    </p>
+  </div>
+  <div class="plugins__grid">
+    {
+      services.map((service) => (
+        <article class="plugin-card" data-plugin={service.id}>
+          <header>
+            <h3>{service.name}</h3>
+            {service.monetizable ? <span class="plugin-card__money">Monetizable</span> : null}
+          </header>
+          <div class="plugin-card__cat">{service.category}</div>
+          <p>{service.what}</p>
+          <ul class="plugin-card__via" aria-label="How it connects">
+            {service.connects.map((via) => (
+              <li>{via}</li>
+            ))}
+          </ul>
+          <footer>
+            <button type="button" class="plugin-card__connect" data-key-name={service.keyName}>
+              Connect
+            </button>
+            <span class="plugin-card__state" aria-live="polite" />
+          </footer>
+        </article>
+      ))
+    }
+  </div>
+</section>
+
+<script>
+  // Public build: shows the state only; never calls any server.
+  for (const button of document.querySelectorAll<HTMLButtonElement>(".plugin-card__connect")) {
+    button.addEventListener("click", () => {
+      const state = button.closest(".plugin-card")?.querySelector<HTMLElement>(".plugin-card__state");
+      if (!state) return;
+      state.textContent = "Available on the private version";
+      state.dataset.state = "unset";
+    });
+  }
+</script>

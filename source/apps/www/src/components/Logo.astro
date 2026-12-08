@@ -1,0 +1,13 @@
+---
+interface Props { href?: string; label?: string }
+const { href = "/", label = "Agent Desk home" } = Astro.props as Props;
+---
+
+<a class="brand-lockup" href={href} aria-label={label}>
+  <svg class="brand-lockup__mark" width="28" height="28" viewBox="0 0 32 32" aria-hidden="true">
+    <rect width="32" height="32" rx="8" fill="#111" />
+    <rect x="7" y="9" width="18" height="12" rx="2.5" fill="none" stroke="#fff" stroke-width="2" />
+    <path d="M12 25h8" stroke="#fff" stroke-width="2" stroke-linecap="round" />
+  </svg>
+  <span class="brand-lockup__word">agent desk</span>
+</a>

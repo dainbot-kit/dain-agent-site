@@ -1,0 +1,29 @@
+---
+import Button from "../components/Button.astro";
+import Footer from "../components/Footer.astro";
+import Header from "../components/Header.astro";
+import { githubStarsLabel } from "../github";
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+
+const starsLabel = await githubStarsLabel();
+---
+
+<BaseLayout
+  title="Page not found · Agent Desk"
+  description="The requested Agent Desk page does not exist."
+  index={false}
+>
+  <div class="container">
+    <Header starsLabel={starsLabel} />
+    <main id="main" class="privacy-copy">
+      <h1>Page not found</h1>
+      <p>The page you requested does not exist. Return home or continue with the self-hosting guide.</p>
+      <div class="cta-actions">
+        <Button href={import.meta.env.BASE_URL}>Home</Button>
+        <Button href="/dain-agent-site/#selfhost" variant="secondary">Read the docs</Button>
+      </div>
+    </main>
+    <Footer />
+  </div>
+</BaseLayout>
